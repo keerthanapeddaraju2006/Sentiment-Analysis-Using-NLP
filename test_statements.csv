@@ -1,0 +1,13 @@
+statement,sentiment
+this is amazing,positive
+its terrible,negative
+okay fine,neutral
+love it,positive
+hate this,negative
+whatever,neutral
+fantastic work,positive
+awful experience,negative
+average day,neutral
+wonderful time,positive
+horrible mistake,negative
+normal stuff,neutral

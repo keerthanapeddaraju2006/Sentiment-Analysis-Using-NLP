@@ -1,0 +1,31 @@
+cleaned,sentiment
+amazing fantastic wonderful great love happy excited,positive
+absolutely brilliant outstanding excellent superb adore joyful,positive
+incredible awesome spectacular terrific amazing delighted,positive
+perfect flawless impeccable outstanding fantastic thrilled,positive
+wonderful delightful fabulous terrific amazing overjoyed,positive
+brilliant genius masterful expert perfect exceptional,positive
+outstanding exceptional remarkable impressive superior brilliant,positive
+superb magnificent glorious splendid outstanding exceptional,positive
+terrific fabulous wonderful amazing incredible fantastic,positive
+exceptional remarkable extraordinary outstanding brilliant superb,positive
+absolutely perfect ideal impeccable flawless spotless exact,neutral
+completely neutral objective impartial unbiased even handed,neutral
+just okay average ordinary standard typical regular,neutral
+fair reasonable moderate acceptable tolerable satisfactory,neutral
+normal usual standard typical common everyday ordinary,neutral
+standard routine regular ordinary commonplace everyday,neutral
+typical usual common normal standard everyday ordinary,neutral
+regular ordinary commonplace usual standard typical,neutral
+ordinary usual common everyday standard routine normal,neutral
+everyday ordinary common usual typical standard routine,neutral
+the movie was great,positive
+i love this product,positive
+excellent service,positive
+this is terrible,negative
+i hate it,negative
+awful experience,negative
+horrible mistake,negative
+very bad,negative
+the movie was not bad,positive
+it is ok,neutral
